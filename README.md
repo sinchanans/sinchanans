@@ -33,4 +33,4 @@ Performed functional testing for machine learning prediction workflows and API i
 
 ### 📫 Connect With Me
 - LinkedIn: https://linkedin.com/in/sinchana-n-s
-- Email: sinchanans30.com
+- Email: sinchanans30@gmail.com
